@@ -1,2 +1,2 @@
-# primality-test
-素数判定をするプログラムをいくつか実装してテストするためのコードをまとめていく予定です。
+# numbers
+This repository is test for integers. 
