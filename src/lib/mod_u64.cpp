@@ -13,7 +13,7 @@ u64 mod_pow(u64 a, u64 b, u64 mod) {
     u64 result = 1;
     a %= mod;
     while (b > 0) {
-        if (b&1) mod_mul(result, a, mod);
+        if (b&1) result = mod_mul(result, a, mod);
         a = mod_mul(a, a, mod);
         b >>= 1;
     }
