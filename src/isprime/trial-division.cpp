@@ -1,12 +1,13 @@
-#include <cstdint>
+#include <gmpxx.h>
 #include <iostream>
 #include <string>
 
-bool isprime(uint64_t n) {
+bool isprime(mpz_class n) {
     if (n < 2) return false;
     if (n % 2 == 0) return n == 2;
 
-    for (uint64_t i = 3; i * i <= n; i += 2) {
+    mpz_class lim = sqrt(n);
+    for (mpz_class i = 3; i * i <= n; i += 2) {
         if (n % i == 0) return false;
     }
 
@@ -16,11 +17,11 @@ bool isprime(uint64_t n) {
 int main(int argc, char* argv[]) {
     
     if (argc != 2) {
-        std::cout << "usage: ./trial-division <uint64-integer>\n";
+        std::cout << "usage: ./trial-division <integer>\n";
         return 1;
     }
 
-    uint64_t N = std::stoull(std::string(argv[1]));
+    mpz_class N(argv[1]);
 
     std::cout << N << (isprime(N) ? " is prime\n" : " is not prime\n");
     
