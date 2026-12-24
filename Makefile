@@ -2,7 +2,7 @@ CXX      := g++
 AR       := ar
 CXXFLAGS := -std=c++23 -O2 -Wall -Wextra
 CPPFLAGS := -Isrc/lib
-LDLIBS   :=
+LDLIBS   := -lgmpxx -lgmp
 
 APP_SRC := $(shell find src -path src/lib -prune -o -name '*.cpp' -print)
 LIB_SRC := $(shell find src/lib -name '*.cpp')
