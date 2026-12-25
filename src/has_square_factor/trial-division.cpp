@@ -12,6 +12,7 @@ bool has_square_factor(mpz_class n) {
     for (mpz_class i = 3; i <= lim; i += 2) {
         if (n % i == 0) {
              n /= i;
+             lim = sqrt(n);
              if (n % i == 0) return true;
         }
     } 
