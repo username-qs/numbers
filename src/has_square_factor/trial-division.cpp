@@ -21,13 +21,15 @@ bool has_square_factor(mpz_class n) {
 
 int main(int argc, char* argv[]) {
     if (argc != 2) {
-        std::cout << "usage: ./*/trial-division <integer>\n";
+        std::cerr << "usage: ./trial-division <positive-integer>\n";
         return 1;
     }
     
     mpz_class N(argv[1]);
 
-    std::cout << N << (has_square_factor(N) ? " has square factor\n" : " doesn't have square factor\n");
+    std::cout << N
+        << (has_square_factor(N) ? " has square factor \n"
+                : " does not have square factor\n");
 
     return 0;
 }

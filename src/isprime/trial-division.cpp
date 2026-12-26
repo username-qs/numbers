@@ -16,7 +16,7 @@ bool isprime(mpz_class n) {
 int main(int argc, char* argv[]) {
     
     if (argc != 2) {
-        std::cout << "usage: ./trial-division <integer>\n";
+        std::cerr << "usage: ./trial-division <integer>\n";
         return 1;
     }
 

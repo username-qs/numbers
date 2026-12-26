@@ -41,7 +41,7 @@ bool isprime(u64 n) {
 int main(int argc, char* argv[]) {
 
     if (argc != 2) {
-        std::cout << "usage: ./miller-rabin_u64 <uint64-integer>\n";
+        std::cerr << "usage: ./miller-rabin_u64 <uint64-integer>\n";
         return 1;
     }
 
